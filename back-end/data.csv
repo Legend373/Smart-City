@@ -1,0 +1,8 @@
+userId,userEmail,utilityType,amount,dueDate,billingPeriodStart,billingPeriodEnd,usage,unit
+user001,y918473@gmail.com,electricity,156.75,2025-02-15,2025-01-01,2025-01-31,520,kWh
+user002,yasminan373@gmail.com,water,67.30,2025-02-20,2025-01-01,2025-01-31,7500,gallons
+user003,carol.davis@example.com,gas,89.45,2025-02-18,2025-01-01,2025-01-31,85,therms
+user004,david.brown@example.com,internet,79.99,2025-02-10,2025-01-01,2025-01-31,,
+user005,emma.wilson@example.com,waste,45.00,2025-02-25,2025-01-01,2025-01-31,,
+user006,frank.miller@example.com,electricity,203.15,2025-02-12,2025-01-01,2025-01-31,680,kWh
+user007,grace.lee@example.com,water,52.80,2025-02-22,2025-01-01,2025-01-31,6200,gallons
